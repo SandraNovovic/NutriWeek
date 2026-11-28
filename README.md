@@ -4,6 +4,23 @@ NutriWeek is an ASP.NET Core MVC web application for planning meals, organizing 
 
 The project started as an ASP.NET Fundamentals application and was extended for the ASP.NET Advanced course with a layered architecture, ASP.NET Core Identity roles, an Administration Area, service-layer unit tests, pagination, search and filtering, API endpoints, security checks, structured ingredient management, and automated shopping-list calculations.
 
+## Project Statistics
+
+- 40 Razor views
+- 13 MVC / API controllers
+- 7 domain entity models
+- 6 tested business services
+- 85 automated service-layer tests
+- 84.61% line coverage for `NutriWeek.Services.Core`
+
+
+The raw Cobertura report also includes data access, migrations, generated code,
+and other non-service assemblies. The figures above refer specifically to
+`NutriWeek.Services.Core`, which contains the business logic targeted by the
+exam coverage requirement.
+
+This exceeds the project requirement of at least 65% coverage of business logic implemented in services.
+
 ## Features
 
 ### Dishes
@@ -80,22 +97,23 @@ The solution is separated into focused projects and layers:
 ```text
 NutriWeekProject
 │
-├── NutriWeek                     Web / MVC layer
+├── NutriWeek.Web                     Web / MVC layer
 │   ├── Controllers
 │   ├── Areas/Admin
 │   ├── Views
 │   ├── API Controllers
 │   └── Program.cs
-│
+├── NutriWeek.Web.ViewModels      MVC view models
+
 ├── NutriWeek.Data.Models         Entity models and enums
 ├── NutriWeek.Data                EF Core, repositories, configurations,
 │                                 migrations and seeding
 ├── NutriWeek.Services.Core       Business logic services
 ├── NutriWeek.Services.Core.Data  Service request/response models
-├── NutriWeek.Web.ViewModels      MVC view models
-├── NutriWeek.Web.Infrastructure  Web infrastructure
-├── NutriWeek.GCommon             Shared constants, validation and utilities
 └── NutriWeek.Services.Tests      NUnit service-layer tests
+
+├── NutriWeek.GCommon             Shared constants, validation and utilities
+
 ```
 
 The application follows a Controller -> Service -> Repository -> Database flow. Controllers are responsible for HTTP and view concerns, services contain business rules, and repositories provide data access through Entity Framework Core.
@@ -294,8 +312,8 @@ Install:
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
-cd NutriWeekProject
+git clone https://github.com/SandraNovovic/NutriWeek.git
+cd NutriWeek
 ```
 
 ### 2. Restore dependencies

@@ -13,7 +13,7 @@ using NutriWeek.Web.ViewModels.Dishes;
 
 using System.Security.Claims;
 
-using static NutriWeek.GCommon.TempDateMessages;
+using static NutriWeek.GCommon.TempDataMessages;
 
 namespace NutriWeek.Web.Controllers
 {

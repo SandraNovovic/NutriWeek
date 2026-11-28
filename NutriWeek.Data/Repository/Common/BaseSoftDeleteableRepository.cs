@@ -1,9 +1,9 @@
-﻿namespace CinemaApp.Data.Repository.Common
+﻿namespace NutriWeek.Data.Repository.Common
 {
     using Microsoft.EntityFrameworkCore;
     
 
-    using NutriWeek.Data.Repository.Common;
+
     using NutriWeek.Data;
     using NutriWeek.Data.Repository.Interfaces.Common;
     using NutriWeek.GCommon.Models;

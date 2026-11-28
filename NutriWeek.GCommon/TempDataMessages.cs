@@ -1,6 +1,6 @@
 ﻿namespace NutriWeek.GCommon
 {
-    public static class TempDateMessages
+    public static class TempDataMessages
     {
 
         public const string AddDishErrorMessage = "An error occurred while adding the dish. Please try again.";

@@ -1,4 +1,4 @@
-﻿using CinemaApp.Data.Repository.Common;
+﻿using NutriWeek.Data.Repository.Common;
 using NutriWeek.Data.Models;
 using NutriWeek.Data.Repository.Interfaces;
 using System;

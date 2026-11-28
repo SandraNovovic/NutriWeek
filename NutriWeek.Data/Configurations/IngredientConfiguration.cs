@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
 using NutriWeek.Data.Models;
 
-namespace NutriWeek.Data.Configuration
+namespace NutriWeek.Data.Configurations
 {
     public class IngredientConfiguration
         : IEntityTypeConfiguration<Ingredient>
